@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>6 Bulan Kita ❤️ Mochii</title>
+
+<style>
+
+body{
+margin:0;
+font-family:'Comic Sans MS', cursive;
+background:linear-gradient(135deg,#ffd6e7,#ffe6f2,#fff0f6);
+text-align:center;
+overflow-x:hidden;
+}
+
+.container{
+padding:40px 20px;
+}
+
+h1{
+font-size:3em;
+color:#ff4d88;
+margin-bottom:10px;
+}
+
+.subtitle{
+font-size:20px;
+color:#ff6699;
+margin-bottom:30px;
+}
+
+.photo{
+width:280px;
+border-radius:20px;
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+margin-bottom:25px;
+}
+
+.card{
+background:white;
+border-radius:25px;
+padding:25px;
+margin:30px auto;
+max-width:650px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+button{
+background:#ff4d88;
+color:white;
+border:none;
+padding:15px 28px;
+font-size:18px;
+border-radius:40px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.07);
+background:#ff2f73;
+}
+
+#loveMessage{
+margin-top:20px;
+font-size:20px;
+color:#444;
+display:none;
+line-height:1.6;
+}
+
+.reasons p{
+font-size:18px;
+margin:8px 0;
+}
+
+.footer{
+margin-top:40px;
+font-size:14px;
+color:#777;
+}
+
+/* falling hearts */
+.heart{
+position:fixed;
+top:-10px;
+color:#ff4d88;
+font-size:20px;
+animation:fall linear forwards;
+}
+
+@keyframes fall{
+0%{transform:translateY(-10vh);opacity:1}
+100%{transform:translateY(110vh);opacity:0}
+}
+
+.music{
+margin-top:20px;
+}
+
+iframe{
+border-radius:12px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Happy 6 Months Mochii ❤️</h1>
+<p class="subtitle">Satu semester bareng kamu ✨</p>
+
+<!-- FOTO KALIAN -->
+<img src="mochii.png" class="photo" alt="Foto kita">
+
+<div class="card">
+<h2>Hai Mochii 🥺</h2>
+<p>
+Gak kerasa ya kita udah bareng selama <b>6 bulan</b>.
+Terima kasih sudah hadir di hidup aku.
+Kamu selalu bikin hari aku lebih bahagia, lebih seru, dan lebih berarti.
+</p>
+
+<button onclick="showLove()">Klik Ini Mochii 💌</button>
+
+<div id="loveMessage">
+Aku cuma mau bilang...
+<br><br>
+<b>Aku sayang banget sama kamu ❤️</b>
+<br><br>
+Terima kasih sudah bertahan sampai sejauh ini.
+Semoga kita bisa terus bareng lebih lama lagi.
+<br><br>
+Happy 6 months ya mochii 🥰
+</div>
+</div>
+
+<div class="card reasons">
+<h2>Kenapa Aku Sayang Mochii</h2>
+<p>💖 Karena kamu lucu</p>
+<p>💖 Karena kamu selalu ada</p>
+<p>💖 Karena kamu bikin aku ketawa</p>
+<p>💖 Karena kamu bikin hidup aku lebih berwarna</p>
+<p>💖 Karena kamu adalah kamu</p>
+</div>
+
+<div class="card music">
+<h2>Lagu Untuk Kita 🎵</h2>
+<p>Sheila On 7 — Kita</p>
+
+<iframe width="300" height="170" 
+src="https://www.youtube.com/embed/8Y8yFq4xg2U" 
+title="Sheila On 7 - Kita" 
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+allowfullscreen></iframe>
+
+</div>
+
+<div class="footer">
+Made with ❤️ by pacar kamu
+</div>
+
+</div>
+
+<script>
+
+function showLove(){
+var msg=document.getElementById("loveMessage");
+msg.style.display="block";
+}
+
+function createHeart(){
+const heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="❤";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(Math.random()*3+3)+"s";
+heart.style.fontSize=(Math.random()*20+15)+"px";
+document.body.appendChild(heart);
+setTimeout(()=>{heart.remove()},6000);
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
